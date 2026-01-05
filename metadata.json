@@ -1,0 +1,7 @@
+{
+  "name": "Lab Assistant: Oscilloscope & GBF",
+  "description": "An AI-powered lab assistant for physics experiments involving Oscilloscopes and Low-Frequency Signal Generators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
